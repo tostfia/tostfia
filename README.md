@@ -1,4 +1,3 @@
-
 # Hi, I'm Sofia
 
 MSc student in Computer Engineering at the University of Rome "Tor Vergata", with a focus on cybersecurity. 
@@ -10,14 +9,10 @@ MSc student in Computer Engineering at the University of Rome "Tor Vergata", wit
 
 <sub>Also: Ghidra, x64dbg, Wireshark, IBM CPLEX, SimPy, scikit-learn, Weka</sub>
 
-
 ---
 
 ## Most used languages
 
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tostfia&theme=tokyonight" alt="Most used languages" />
-</p>
+[![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=tostfia&layout=donut&theme=cobalt)](https://github.com/tostfia)
 
 ---
-
