@@ -16,7 +16,7 @@ MSc student in Computer Engineering at the University of Rome "Tor Vergata", wit
 ## Most used languages
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tostfia&layout=donut&hide_border=true&theme=tokyonight" alt="Most used languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tostfia&theme=tokyonight" alt="Most used languages" />
 </p>
 
 ---
